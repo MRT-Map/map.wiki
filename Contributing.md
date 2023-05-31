@@ -30,7 +30,7 @@ When you are done, create a pull request onto this main repository. After 7d han
 
 ## Steps to map a city
 1. Map the roads. They are line components.
-   - A list of road types: localHighwaySlip, bRoadSlip, aRoadSlip, localPedestrianQuaternaryRoad, localQuaternaryRoad, localPedestrianTertiaryRoad, localTertiaryRoad, localSecondaryRoad, localMainRoad, localHighway, bRoad, aRoad
+   - A list of road types: `localHighwaySlip`, `bRoadSlip`, `aRoadSlip`, `localPedestrianQuaternaryRoad`, `localQuaternaryRoad`, `localPedestrianTertiaryRoad`, `localTertiaryRoad`, `localSecondaryRoad`, `localMainRoad`, `localHighway`, `bRoad`, `aRoad`
    - If it is one-way, add `oneway` to the tags
    - If it is elevated or underground, append `_elevated` or `_underground`. For example, `localHighway_underground`
    - <s>Pedestrian crossing? Use `pedestrianCrossing` (point component) on a node where there is a crossing</s>
@@ -56,23 +56,23 @@ When you are done, create a pull request onto this main repository. After 7d han
    - If you have a national park, don't map it yet.
    - If you have a plaza, use `plaza`.
 7. Mark individual services (optional)
-   - All are point components. They are parking, bikeRack, shop, restaurant, hotel, arcade, supermarket, clinic, library, placeOfWorship, petrol, cinema, bank, gym, shelter, playground, fountain, taxiStand, pickUpDropOff, attraction
+   - All are point components. They are `parking`, `bikeRack`, `shop`, `restaurant`, `hotel`, `arcade`, `supermarket`, `clinic`, `library`, `placeOfWorship`, `petrol`, `cinema`, `bank`, `gym`, `shelter`, `playground`, `fountain`, `taxiStand`, `pickUpDropOff`, `attraction`
 8. Map the zones of the city.
-   - Types: residentialArea, industrialArea, commercialArea, officeArea, residentialOfficeArea, schoolArea, healthArea, agricultureArea, militaryArea
+   - Types: `residentialArea`, `industrialArea`, `commercialArea`, `officeArea`, `residentialOfficeArea`, `schoolArea`, `healthArea`, `agricultureArea`, `militaryArea`
    - If you have a national park area don't use this
    - You can anchor to other nodes for this, if possible.
 9. Map heliports, seaplane ports, waterports, airports and bus stops.
-   - Types: gate, apron, taxiway, runway, helipad. Gate and Helipad are area components, not a point. Taxiway and runway are lines
+   - Types: `gate`, `apron`, `taxiway`, `runway`, `helipad`. `gate` and `helipad` are area components, not a point. `taxiway` and `runway` are lines
    - For buildings use `transportBuilding`
    - Mark bus stops and waterports with `ferryStop` or `busStop`
    - If it is a local ferry you can also map the route with `ferryLine`
 10. Map the natural features around your town. This includes national parks and empty patches
-   - Types: grass, shrub, forest, stone, sand
-   - If you have lakes use `waterSmall`, if you are next to a large ocean use `waterLarge`
-   - If you have a small island use `landSmall`; or if its large (like Kazeshima) use `landLarge`
+    - Types: `grass`, `shrub`, `forest`, `stone`, `sand`
+    - If you have lakes use `waterSmall`, if you are next to a large ocean use `waterLarge`
+    - If you have a small island use `landSmall`; or if its large (like Kazeshima) use `landLarge`
 11. Map the subdivisions and town borders. 
-   - Types: `subdistrict`, `district`, `town`
-   - They are area components
+    - Types: `subdistrict`, `district`, `town`
+    - They are area components
 
 ## Important things to remember
 - If you are mapping for the first time, check with me often if the format is correct. You might be mapping it wrong, who knows?
