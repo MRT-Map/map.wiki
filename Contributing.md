@@ -16,7 +16,7 @@ A list of namespaces can be found in #namespace-list in the MRT Mapping Services
 
 ## Mapping the place (Stencil2)
 
-Stencil2 is an map data editor made by \_\_7d. You can download it [here](https://mrt-map.github.io/stencil2).
+Stencil2 is an map data editor made by \_\_7d. You can download it [here](https://github.com/mrt-map/stencil2).
 
 The current version as of writing is **v2.1.0**. A manual is available [here](https://github.com/mrt-map/stencil2/wiki).
 
