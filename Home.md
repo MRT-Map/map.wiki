@@ -6,4 +6,4 @@ The MRT City Map is a project initiated by the MRT Mapping Services as an altern
 - has Airportcalc 2, to calculate land areas, especially for airports
 - *soon: distance calculator*
 
-For more info, navigate to the pages for [city map](City-Map) and [contributing](Contributing)
+For more info, navigate to the pages for the [city map](City-Map) and [contributing](Contributing)
