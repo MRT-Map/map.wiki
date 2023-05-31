@@ -80,3 +80,4 @@ When you are done, create a pull request onto this main repository. After 7d han
 
 ## FAQ
 * **This Github thing is too convoluted for me!** You can just dm it to 7d, he will check and upload it for you :)
+* **When will my data appear on the map?** Every hour a render job will be run on the main branch of `map-data` and the tiles will be updated with your new data automatically.
